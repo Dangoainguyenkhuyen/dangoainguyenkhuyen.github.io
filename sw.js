@@ -1,5 +1,5 @@
 // Service worker: lấy bản mới nhất khi có mạng, dùng bản đã lưu khi mất sóng.
-const CACHE = 'sotay-dalat-v3';
+const CACHE = 'sotay-dalat-v4';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './day-truc.wav'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
